@@ -1,0 +1,53 @@
+repo: Sman19/E90-ext.380x260px
+branch: main
+chassis: E90
+angles:
+  - front_angle
+  - side
+  - front
+  - back_angle
+  - back
+
+colors:
+  "300":
+    name: Alpine White
+    code: "300"
+    variants:
+      pre_lci:
+        219M:
+          side: "E90 Alpine White Pre-LCI 219M.webp"
+          front_angle: "E90 Alpine White Pre-LCI 219M Front Angle.webp"
+          front: "E90 Alpine White Pre-LCI 219M Front.webp"
+          back_angle: "E90 Alpine White Pre-LCI 219M Back Angle.webp"
+          back: "E90 Alpine White Pre-LCI 219M Back.webp"
+        220M:
+          side: "E90 Alpine White Pre-LCI 220M.webp"
+          front_angle: "E90 Alpine White Pre-LCI 220M Front Angle.webp"
+          front: "E90 Alpine White Pre-LCI 220M Front.webp"
+          back_angle: "E90 Alpine White Pre-LCI 220M Back Angle.webp"
+          back: "E90 Alpine White Pre-LCI 220M Back.webp"
+        359M:
+          side: "E90 Alpine White Pre-LCI 359M.webp"
+          front_angle: "E90 Alpine White Pre-LCI 359M Front Angle.webp"
+          front: "E90 Alpine White Pre-LCI 359M Front.webp"
+          back_angle: "E90 Alpine White Pre-LCI 359M Back Angle.webp"
+          back: "E90 Alpine White Pre-LCI 359M Back.webp"
+      lci:
+        219M:
+          side: "E90 Alpine White LCI 219M.webp"
+          front_angle: "E90 Alpine White LCI 219M Front Angle.webp"
+          front: "E90 Alpine White LCI 219M Front.webp"
+          back_angle: "E90 Alpine White LCI 219M Back Angle.webp"
+          back: "E90 Alpine White LCI 219M Back.webp"
+        220M:
+          side: "E90 Alpine White LCI 220M.webp"
+          front_angle: "E90 Alpine White LCI 220M Front Angle.webp"
+          front: "E90 Alpine White LCI 220M Front.webp"
+          back_angle: "E90 Alpine White LCI 220M Back Angle.webp"
+          back: "E90 Alpine White LCI 220M Back.webp"
+        359M:
+          side: "E90 Alpine White LCI 359M.webp"
+          front_angle: "E90 Alpine White LCI 359M Front Angle.webp"
+          front: "E90 Alpine White LCI 359M Front.webp"
+          back_angle: "E90 Alpine White LCI 359M Back Angle.webp"
+          back: "E90 Alpine White LCI 359M Back.webp"
